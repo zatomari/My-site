@@ -56,6 +56,22 @@
                 <li><a href="index.html" class="button">На главную</a></li>
             </ul>
         </article>
+        <section class="journal-subscribe" id="subscribe">
+        <h2 class="journal-subscribe__title">Будьте в форме</h2>
+        <p class="journal-subscribe__text">Подписывайтесь на журнал, чтобы первыми узнавать о новых материалах, интересных находках и событиях из мира визуальной культуры и дизайна.</p>
+        <form class="journal-subscribe__form" data-subscribe-form action="#" method="post" autocomplete="on">
+        <div class="journal-subscribe__fields">
+        <div class="journal-subscribe__field">
+        <label for="subscribe-email" class="sr-only">E-mail</label>
+        <input class="journal-subscribe__input" type="email" name="email" id="subscribe-email" placeholder="E-mail" data-subscribe-email required aria-required="true" aria-describedby="subscribe-message" />
+        </div>
+        <div class="journal-subscribe__field">
+        <button class="journal-subscribe__button" type="submit" data-subscribe-submit>Подписаться</button>
+        </div>
+        </div>
+        <p class="journal-subscribe__message" id="subscribe-message" data-subscribe-message hidden></p>
+        </form>
+        </section>
     </div>
     
 <footer id="footer" class="journal-footer">
@@ -88,6 +104,7 @@
 <script src="assets/js/breakpoints.min.js"></script>
 <script src="assets/js/util.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/subscribe.js"></script>
 
 </body>
 </html>

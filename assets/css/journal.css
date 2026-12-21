@@ -1,0 +1,254 @@
+/* ==========================================================================
+   ФОРМА — дополнительные стили журнала
+   Базовые правила шаблона Massively заданы в assets/css/main.css.
+   Здесь живут кастомные блоки журнала и форма подписки.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Существующие кастомные блоки (секундное зонтирование):
+   классы .eyebrow, .section-intro, .journal-cta, .journal-footer используются
+   в HTML, но раньше не имели стилей. Ниже — минимальное согласованное
+   оформление в духе шаблона.
+   -------------------------------------------------------------------------- */
+.eyebrow {
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-weight: 700;
+	font-size: 0.8rem;
+	letter-spacing: 0.15em;
+	text-transform: uppercase;
+	color: #18bfef;
+	margin: 0 0 1rem 0;
+}
+
+.section-intro {
+	text-align: center;
+	margin: 3rem 0 2.5rem 0;
+}
+
+	.section-intro h2 {
+		margin: 0 0 0.75rem 0;
+	}
+
+	.section-intro p {
+		margin: 0 auto;
+		max-width: 36rem;
+		color: #717981;
+	}
+
+.journal-cta {
+	text-align: center;
+	border-top: solid 2px #eeeeee;
+	border-bottom: solid 2px #eeeeee;
+	margin: 3rem 0;
+	padding: 3rem 1.5rem;
+}
+
+	.journal-cta h2 {
+		margin: 0 0 1rem 0;
+	}
+
+	.journal-cta p {
+		margin: 0 auto 2rem auto;
+		max-width: 36rem;
+		color: #717981;
+	}
+
+.journal-footer {
+	border-top: solid 2px #eeeeee;
+	margin-top: 3rem;
+}
+
+/* --------------------------------------------------------------------------
+   Форма подписки
+   -------------------------------------------------------------------------- */
+.journal-subscribe {
+	position: relative;
+	text-align: center;
+	border-top: solid 2px #eeeeee;
+	border-bottom: solid 2px #eeeeee;
+	margin: 3rem 0;
+	padding: 3rem 1.5rem;
+}
+
+.journal-subscribe__title {
+	font-family: "Merriweather", Georgia, serif;
+	font-weight: 700;
+	font-size: 2rem;
+	line-height: 1.25;
+	margin: 0 0 1rem 0;
+}
+
+.journal-subscribe__text {
+	max-width: 36rem;
+	margin: 0 auto 2rem auto;
+	color: #717981;
+}
+
+.journal-subscribe__form {
+	max-width: 32rem;
+	margin: 0 auto;
+}
+
+.journal-subscribe__fields {
+	display: -moz-flex;
+	display: -webkit-flex;
+	display: -ms-flex;
+	display: flex;
+	-moz-flex-wrap: wrap;
+	-webkit-flex-wrap: wrap;
+	-ms-flex-wrap: wrap;
+	flex-wrap: wrap;
+	-moz-justify-content: center;
+	-webkit-justify-content: center;
+	-ms-justify-content: center;
+	justify-content: center;
+	-moz-align-items: stretch;
+	-webkit-align-items: stretch;
+	-ms-align-items: stretch;
+	align-items: stretch;
+	gap: 1rem;
+}
+
+.journal-subscribe__field {
+	-moz-flex-grow: 1;
+	-webkit-flex-grow: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1;
+	-moz-flex-basis: 14rem;
+	-webkit-flex-basis: 14rem;
+	-ms-flex-basis: 14rem;
+	flex-basis: 14rem;
+}
+
+.journal-subscribe__input {
+	appearance: none;
+	-moz-appearance: none;
+	-webkit-appearance: none;
+	background: transparent;
+	border-radius: 0;
+	border: solid 2px #eeeeee;
+	color: inherit;
+	display: block;
+	outline: 0;
+	padding: 0 1rem;
+	text-decoration: none;
+	width: 100%;
+	height: 3rem;
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-size: 0.9rem;
+	text-align: center;
+}
+
+	.journal-subscribe__input:focus {
+		border-color: #18bfef;
+		box-shadow: inset 0 0 0 1px #18bfef;
+	}
+
+	/* Обязательное поле */
+	.journal-subscribe__input[required] {
+		border-color: #d3d6d9;
+	}
+
+	.journal-subscribe__input.invalid {
+		border-color: #e25445;
+		box-shadow: inset 0 0 0 1px #e25445;
+	}
+
+	.journal-subscribe__input:disabled {
+		opacity: 0.5;
+		cursor: not-allowed;
+	}
+
+.journal-subscribe__button {
+	-moz-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+	-webkit-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+	transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+	border: 0;
+	border-radius: 0;
+	cursor: pointer;
+	display: inline-block;
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-size: 0.8rem;
+	font-weight: 900;
+	letter-spacing: 0.075em;
+	height: 3rem;
+	line-height: 3rem;
+	padding: 0 2rem;
+	text-align: center;
+	text-decoration: none;
+	text-transform: uppercase;
+	white-space: nowrap;
+	background-color: #18bfef;
+	color: #ffffff;
+}
+
+	.journal-subscribe__button:hover {
+		background-color: #35cbf5;
+	}
+
+	.journal-subscribe__button[disabled] {
+		opacity: 0.5;
+		cursor: not-allowed;
+	}
+
+/* Сообщения */
+.journal-subscribe__message {
+	margin: 1.5rem auto 0 auto;
+	max-width: 32rem;
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-size: 0.9rem;
+	line-height: 1.5;
+	color: #717981;
+}
+
+	.journal-subscribe__message.is-error {
+		color: #e25445;
+	}
+
+	.journal-subscribe__message.is-success {
+		color: #2a9d5f;
+	}
+
+/* Скрытое состояние сообщений */
+.journal-subscribe__message[hidden] {
+	display: none;
+}
+
+/* Служебный класс для скрытия видимой подписи поля (доступность) */
+.sr-only {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Адаптивность
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 736px) {
+
+	.journal-subscribe {
+		padding: 2rem 1rem;
+		margin: 2rem 0;
+	}
+
+	.journal-subscribe__title {
+		font-size: 1.6rem;
+	}
+
+	.journal-subscribe__fields {
+		-ms-flex-direction: column;
+		flex-direction: column;
+	}
+
+	.journal-subscribe__button {
+		display: block;
+		width: 100%;
+	}
+
+}
